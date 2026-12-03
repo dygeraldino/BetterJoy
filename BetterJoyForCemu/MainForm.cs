@@ -277,11 +277,6 @@ namespace BetterJoyForCemu {
             }
         }
 
-        private void foldLbl_Click(object sender, EventArgs e) {
-            rightPanel.Visible = !rightPanel.Visible;
-            foldLbl.Text = rightPanel.Visible ? "<" : ">";
-        }
-
         private void cbBox_Changed(object sender, EventArgs e) {
             var coord = settingsTable.GetPositionFromControl(sender as Control);
 

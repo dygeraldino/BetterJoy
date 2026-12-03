@@ -42,7 +42,6 @@
             this.con2 = new System.Windows.Forms.Button();
             this.con1 = new System.Windows.Forms.Button();
             this.btnTip = new System.Windows.Forms.ToolTip(this.components);
-            this.foldLbl = new System.Windows.Forms.Label();
             this.startInTrayBox = new System.Windows.Forms.CheckBox();
             this.btn_open3rdP = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
@@ -228,18 +227,6 @@
             this.btnTip.SetToolTip(this.con1, "Click on Joycons to join/split them");
             this.con1.UseVisualStyleBackColor = true;
             // 
-            // foldLbl
-            // 
-            this.foldLbl.Location = new System.Drawing.Point(274, 20);
-            this.foldLbl.Margin = new System.Windows.Forms.Padding(3, 0, 0, 0);
-            this.foldLbl.Name = "foldLbl";
-            this.foldLbl.Size = new System.Drawing.Size(13, 231);
-            this.foldLbl.TabIndex = 12;
-            this.foldLbl.Text = ">";
-            this.foldLbl.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.btnTip.SetToolTip(this.foldLbl, "Config");
-            this.foldLbl.Click += new System.EventHandler(this.foldLbl_Click);
-            // 
             // startInTrayBox
             // 
             this.startInTrayBox.AutoSize = true;
@@ -299,7 +286,6 @@
             this.rightPanel.Name = "rightPanel";
             this.rightPanel.Size = new System.Drawing.Size(312, 273);
             this.rightPanel.TabIndex = 11;
-            this.rightPanel.Visible = false;
             // 
             // settingsApply
             // 
@@ -342,7 +328,6 @@
             this.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.ClientSize = new System.Drawing.Size(615, 308);
             this.Controls.Add(this.btn_reassign_open);
-            this.Controls.Add(this.foldLbl);
             this.Controls.Add(this.rightPanel);
             this.Controls.Add(this.AutoCalibrate);
             this.Controls.Add(this.btn_open3rdP);
@@ -394,7 +379,6 @@
         private System.Windows.Forms.TableLayoutPanel settingsTable;
         private System.Windows.Forms.Panel rightPanel;
         private System.Windows.Forms.Button settingsApply;
-        private System.Windows.Forms.Label foldLbl;
         private System.Windows.Forms.Button AutoCalibrate;
         private System.Windows.Forms.Button btn_reassign_open;
     }
