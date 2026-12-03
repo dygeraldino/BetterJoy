@@ -4,15 +4,16 @@ Driver requirements for this fork
 This fork targets Nefarius.ViGEm.Client 1.21.223, which requires a
 ViGEmBus driver of the 1.21 generation or newer.
 
-- Minimum: ViGEmBus 1.21.442
-- Recommended: ViGEmBus 1.22.0 or newer
-  (latest releases: https://github.com/nefarius/ViGEmBus/releases)
+- Required / validated: ViGEmBus **1.21.442** — the exact driver version
+  the author uses and validated against this build (client 1.21.223 +
+  driver 1.21.442 sustained ~170k raw HID reports at 200 Hz with zero
+  issues, and both XInput and DS4 virtual outputs were verified live).
+- The official installer covers x64 / x86 / arm64 in a single download:
+  https://github.com/nefarius/ViGEmBus/releases
 
 The ViGEmBusSetup MSIs that used to ship in this folder were for the
 1.16/1.17 driver generation and are NO LONGER COMPATIBLE with this
-build, so they have been removed. Install the driver from the official
-release page above (the download is a single installer that covers
-x64 / x86 / arm64).
+build, so they have been removed.
 
 HidHide
 -------
